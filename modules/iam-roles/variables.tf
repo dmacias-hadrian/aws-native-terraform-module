@@ -21,18 +21,21 @@ variable "enable_ebs_scanning" {
   default     = false
 }
 
+# Updated for govcloud
 variable "aikido_cspm_scanner_role_arn" {
   description = "ARN of the Aikido cloud scanner role"
   type        = string
   default     = "arn:aws:iam::881830977366:role/service-role/lambda-aws-cloud-findings-role-uox26vzd"
 }
 
+# Updated for govcloud
 variable "aikido_ecr_scanner_role_arn" {
   description = "ARN of the Aikido ECR scanner role"
   type        = string
   default     = "arn:aws:iam::881830977366:role/service-role/lambda-container-image-scanner-role-pb0qotst"
 }
 
+# Updated for govcloud
 variable "aikido_ebs_scanner_role_arn" {
   description = "ARN of the Aikido EBS scanner role"
   type        = string
